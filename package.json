@@ -9,16 +9,22 @@
     "svgo": "svgo -r -f static/svg"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.5",
-    "@babel/core": "^7.9.6",
-    "@babel/preset-env": "^7.9.6",
-    "core-js": "^3.6.5",
-    "cssnano": "^8.0.1",
-    "postcss": "^8.1.1",
-    "postcss-cli": "^11.0.0",
-    "postcss-import": "^16.1.0",
-    "postcss-preset-env": "^11.2.0",
+    "@babel/cli": "^7.29.20",
+    "@babel/core": "^7.29.21",
+    "@babel/preset-env": "^7.29.20",
+    "core-js": "^3.52.0",
+    "cssnano": "^10.3.0",
+    "postcss": "^8.5.35",
+    "postcss-cli": "^12.0.0",
+    "postcss-import": "^17.0.1",
+    "postcss-preset-env": "^11.6.3",
     "svgo": "^4.1.0"
   },
-  "browserslist": "> 0.5%, not dead"
+  "browserslist": "> 0.5%, not dead",
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
+  }
 }
